@@ -1,0 +1,167 @@
+.Hero-body {
+  background-color:white;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  gap: 50px;
+}
+.Text {
+  /* background: green; */
+  width: 50%;
+  padding: 80px;
+  opacity: 0;
+  transform: translateY(20px); /* slide up a little */
+  animation: fadeInUp 1.5s ease forwards;
+}
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.Text > h1 {
+  font-family: "Playfair", serif;
+  font-size: 50px;
+  color: purple;
+}
+.Text > p {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: 20px;
+  text-wrap: wrap;
+  margin-top: 30px;
+  color:darkmagenta
+  /* font-style: italic; */
+}
+.Text > p > span {
+  font-style: italic;
+  font-weight: 600;
+}
+.hero {
+  width: 100%;
+  height: 80vh;
+  opacity: 0;
+  transform: translateY(20px); /* slide up a little */
+  animation: fadeInUp 1.5s ease forwards;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.btn {
+  width: 35%;
+  height: 40px;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  margin-top: 20px;
+  color: white;
+  background-color: darkslateblue;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  transition: all 0.3s ease;
+}
+.btn span {
+  /* align-items: center; */
+  font-size: 20px;
+}
+.btn:hover {
+  background-color: #e60073;
+  transform: scale(1.05); /* slightly bigger */
+  box-shadow: 0px 8px 20px rgba(255, 77, 166, 0.4); /* glowing effect */
+}
+/* Tablet large (max-width: 900px) */
+@media screen and (max-width: 900px) {
+  .Hero-body {
+    gap: 20px;
+    padding: 40px;
+    height:120vh
+  }
+  .Text {
+    padding: 40px;
+  }
+  .Text > h1 {
+    font-size: 40px;
+  }
+  .Text > p {
+    font-size: 18px;
+  }
+  .btn {
+    width: 60%;
+  }
+}
+
+/* Tablet small (max-width: 765px) */
+@media screen and (max-width: 765px) {
+  .Hero-body {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    height: auto;
+  }
+  .Text {
+    width: 100%;
+    padding: 20px;
+  }
+  .Text > h1 {
+    font-size: 36px;
+  }
+  .hero {
+    height: auto;
+    width: 80%;
+  }
+  .btn {
+    width: 70%;
+  }
+}
+
+/* Mobile medium (max-width: 476px) */
+@media screen and (max-width: 476px) {
+  .Text > h1 {
+    font-size: 28px;
+  }
+  .Text > p {
+    font-size: 16px;
+  }
+  .btn {
+    width:80%;
+    height: 45px;
+    font-size: 14px;
+  }
+}
+
+/* Mobile small (max-width: 414px) */
+@media screen and (max-width: 414px) {
+  .Text {
+    padding: 10px;
+  }
+  .Text > h1 {
+    font-size: 24px;
+  }
+  .btn {
+    width: 90%;
+  }
+}
+
+/* Mobile extra small (max-width: 320px) */
+@media screen and (max-width: 320px) {
+  .Text > h1 {
+    font-size: 20px;
+  }
+  .Text > p {
+    font-size: 14px;
+  }
+  .btn {
+    width: 100%;
+    font-size: 13px;
+  }
+}
+
+

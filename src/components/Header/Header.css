@@ -1,0 +1,183 @@
+.Header-body {
+  width: 100%;
+  height: 100px;
+  background-color: beige;
+  position: sticky;
+  display: flex;
+  justify-content: center;
+  top: 0px;
+  bottom: 0px;
+  left: 0px;
+  z-index: 1000;
+}
+.Header-wrapper {
+  display: flex;
+  justify-content: space-between;
+  width: 50%;
+  height: 100%;
+  align-items: center;
+  position: relative;
+}
+.Header-wrapper > h3 {
+  font-size: 30px;
+  font-family: "Dancing Script", cursive;
+  font-style: italic;
+  cursor: pointer;
+  color:purple
+}
+
+.right-header-side {
+  width: 40%;
+  height: 100%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 30px;
+  position: relative;
+}
+nav {
+  width: 50%;
+}
+nav > ul {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+nav > ul > li {
+  list-style-type: none;
+  font-size: 18px;
+  display: flex;
+  width: 35px;
+  cursor: pointer;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  transition: text-shadow 0.3s ease;
+  color:purple
+}
+nav > ul > li:hover {
+  text-shadow: 0 0 10px #00f, 0 0 20px #0ff;
+  transform: scale(1.1);
+}
+.profile-with-icon {
+  width: 50%;
+  display: flex;
+  justify-content: space-around;
+  font-size: 20px;
+  cursor: pointer;
+  COLOR:purple
+}
+.MENU{
+  display: none;
+  font-size:30px;
+}
+
+.icon-with-count {
+  display: flex;
+  align-items: center;
+  position: relative;
+  cursor: pointer;
+}
+.icon-count {
+  font-size: 15px;
+  position: absolute;
+  /* background: green; */
+  width:5px;
+  padding: 10px;
+  color: PURPLE;
+  /* top:6px; */
+  bottom: 2px;
+  left: 20%;
+  /* right:10%; */
+}
+.drop-show-body {
+  background: lightslategray;
+  width: 100%;
+  height: 20vh;
+  position: absolute;
+  top: 100%;
+  border-radius: 5px;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+  gap: 20px;
+  display: flex;
+}
+.userdrop {
+  background-color: lightslategrey;
+  width: 70%;
+  height: 30vh;
+  position: absolute;
+  top: 100%;
+  border-radius: 5px;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+@media screen and (max-width: 900px) {
+  .Header-wrapper {
+    width: 100%;
+
+  }
+  nav {
+    display: none;
+  }
+  .right-header-side{
+    width:50%;
+  }
+  .MENU{
+  display: block;
+}
+.profile-with-icon{
+  width:100%;
+}
+}
+@media screen and (max-width: 765px) {
+  .Header-wrapper {
+    width: 80%;
+  }
+  .Header-wrapper > h3 {
+    padding-right: 60%;
+  }
+  nav {
+    display: none; 
+  }
+  .profile-with-icon {
+    font-size: 20px;
+    display: none;
+  }
+}
+
+/* Mobile medium (max-width: 476px) */
+@media screen and (max-width: 476px) {
+  .Header-body {
+    height: 80px;
+  }
+  .Header-wrapper > h3 {
+    font-size: 22px;
+  }
+  .profile-with-icon {
+    gap: 10px;
+    font-size: 16px;
+  }
+}
+
+/* Mobile small (max-width: 414px) */
+@media screen and (max-width: 414px) {
+  .Header-body {
+    flex-direction: column;
+    height: auto;
+    padding: 10px 0;
+  }
+  .Header-wrapper {
+    flex-direction: column;
+    width: 100%;
+  }
+}
+
+/* Mobile extra small (max-width: 320px) */
+@media screen and (max-width: 320px) {
+  .Header-wrapper > h3 {
+    font-size: 18px;
+  }
+  .profile-with-icon {
+    font-size: 14px;
+  }
+}
